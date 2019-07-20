@@ -10,7 +10,7 @@
 </p>
 
 <ul>
-<li><b>Biografía</b></li><p align="justify"> Biólogo y estudiante de pregrado de Ingeniería de Sistemas de la Pontificia Universidad Javeriana. Nació y creció en la ciudad de Bogotá. Desde niño sintió curiosidad por entender cómo funciona el mundo por lo que quiso ser un científico. Además, se adentró al mundo de la computación a los 3 años cuando tuvo acceso a su primera computadora, lo que percibió de inmediato como un área del futuro, por lo que más tarde después de conocer la programación lo llevó a estudiar Ingeniería de Sistemas.</p>
+<li><b>Biografía</b></li><p align="justify"> Biólogo y estudiante de pregrado de Ingeniería de Sistemas de la Pontificia Universidad Javeriana. Nació y creció en la ciudad de Bogotá. Desde niño sintió curiosidad por entender cómo funciona el mundo por lo que quiso ser un científico. Además, se adentró al mundo de la computación a los 3 años cuando tuvo acceso a su primera computadora, lo que percibió de inmediato como un área del futuro, por lo que más tarde después de conocer la programación lo llevó a estudiar también Ingeniería de Sistemas.</p>
 <li><b>Rol</b></li><p align="justify">Líder.</p>
 
 <li><b>Responsabilidades</b></li><p align="justify">Descripción.</p>
