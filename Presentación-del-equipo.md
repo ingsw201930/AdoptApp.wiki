@@ -39,7 +39,7 @@
 </p>
 </ul>
 
-### Jose Nicolas Garcia Pineda
+### José Nicolás García Pineda
 <p align="center">
   <img width="157" height="200" src="https://github.com/ingsw201930/AdoptApp/blob/master/fotos_integrantes/nicolas_garcia.png">
 </p>
