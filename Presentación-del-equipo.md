@@ -10,7 +10,7 @@
 </p>
 
 <ul>
-<li><b>Biografía</b></li><p align="justify"> Biólogo y estudiante de pregrado de Ingeniería de Sistemas de la Universidad Javeriana. Nació y creció en la ciudad de Bogotá. Desde niño sintió curiosidad por entender cómo funciona el mundo por lo que quiso ser un científico. Además, se adentró al mundo de la computación a los 3 años cuando tuvo acceso a su primera computadora, lo que percibió de inmediato como un área del futuro, por lo que más tarde después de conocer la programación lo llevó a estudiar Ingeniería de Sistemas. Dedica su tiempo libre a practicar ciclismo y a jugar videojuegos.</p>
+<li><b>Biografía</b></li><p align="justify"> Biólogo y estudiante de pregrado de Ingeniería de Sistemas de la Pontificia Universidad Javeriana. Nació y creció en la ciudad de Bogotá. Desde niño sintió curiosidad por entender cómo funciona el mundo por lo que quiso ser un científico. Además, se adentró al mundo de la computación a los 3 años cuando tuvo acceso a su primera computadora, lo que percibió de inmediato como un área del futuro, por lo que más tarde después de conocer la programación lo llevó a estudiar Ingeniería de Sistemas.</p>
 <li><b>Rol</b></li><p align="justify">Líder.</p>
 
 <li><b>Responsabilidades</b></li><p align="justify">Descripción.</p>
@@ -24,7 +24,7 @@
 
 <ul>
 <p align="justify">
-<li><b>Biografía</b></li> <p align="justify">Nació el 11 de mayo de 1998 en la ciudad de Bogotá, Colombia, realizó sus estudios de primaria en el Instituto San Bernardo de la Salle y en el Colegio Nuevo Campestre donde también cursó y terminó la secundaria. Actualmente está realizando sus estudios universitarios en la carrera de Ingeniería de Sistemas en la Pontificia Universidad Javeriana, actualmente está cursando su octavo semestre.</p>
+<li><b>Biografía</b></li> <p align="justify">Nació el 11 de mayo de 1998 en la ciudad de Bogotá, Colombia. Realizó sus estudios de primaria en el Instituto San Bernardo de la Salle y en el Colegio Nuevo Campestre donde cursó y terminó la secundaria. Actualmente está realizando sus estudios universitarios en la carrera de Ingeniería de Sistemas en la Pontificia Universidad Javeriana, actualmente está cursando su octavo semestre.</p>
 
 <li><b>Rol</b></li><p align="justify">Descripción.</p>
 
