@@ -1,5 +1,5 @@
-Equipo: Hydra
-Proyecto: AdoptApp
+## Equipo: Hydra
+## Proyecto: AdoptApp
 Integrantes
 
 Adrián Esteban García Ardila
