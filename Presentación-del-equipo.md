@@ -28,7 +28,7 @@
 * Responsabilidades:
 
 ### Jose Nicolas Garcia Pineda
-![nicolas_garcia](https://github.com/ingsw201930/AdoptApp/blob/master/fotos_integrantes/nicolas_garcia.png)
+![nicolas_garcia](https://github.com/ingsw201930/AdoptApp/blob/master/fotos_integrantes/nicolas_garcia2.png)
 * Biografía: nació el 11 de agosto de 1998 en el municipio de Soacha, Cundinamarca, donde realizó sus estudios de básica primaria y bachillerato  en una institución de Fe y Alegría. Posteriormente ingresó a estudiar Ingeniería Electrónica en la Pontificia Universidad Javeriana en el año 2016. En el mismo año empezó a estudiar inglés en Berlitz Language Institute. Actualmente estudia Ingeniería Electrónica e Ingeniera de Sistemas en la Universidad Javeriana donde cursa el octavo semestre.
 
 * Rol:
