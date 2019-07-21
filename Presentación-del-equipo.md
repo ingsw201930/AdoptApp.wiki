@@ -35,11 +35,15 @@
 
 ### Esteban Moreno Castillo
 
+<p align="center">
+  <img width="200" height="200" src="https://github.com/ingsw201930/AdoptApp/blob/master/fotos_integrantes/esteban_moreno.jpg">
+</p>
+
 <ul>
 <p align="justify">
-<li><b>Biografía</b></li><p align="justify">Descripción.</p>
+<li><b>Biografía</b></li><p align="justify">Estudiante de Ingeniería de Sistemas de la Pontificia Universidad Javeriana con áfines y experiencia en programación móvil y aplicaciones multi-plataforma. Sus gustos están dados por la literatura, el teatro, circo y la astronomía. Se reconoce como una persona creativa y didáctica. Se desenvuelve en el diseño y en los sistemas de información personalizados.</p>
 
-<li><b>Rol</b></li><p align="justify">Descripción.</p>
+<li><b>Rol</b></li><p align="justify">Diseñador.</p>
 
 <li><b>Responsabilidades</b></li><p align="justify">Descripción.</p>
 </p>
