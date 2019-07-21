@@ -14,7 +14,7 @@
 
 <li><b>Rol</b></li><p align="justify">Líder del proyecto.</p>
 
-<li><b>Responsabilidades</b></li><p align="justify">Descripción.</p>
+<li><b>Responsabilidades</b></li><p align="justify">Atender las necesidades de los demás expertos, brindando una solución a los requerimientos que soliciten. Realizar asignaciones de trabajo y establecer el control de los avances del proyecto, organizando juntas para seguimiento. Ser el contacto principal con el cliente y velar porque las necesidades que se pretender solucionar con el proyecto sean satisfechas con un producto de alta calidad.</p>
 </ul>
 
 ### Diego Alejandro Mateus Cruz
@@ -29,7 +29,7 @@
 
 <li><b>Rol</b></li><p align="justify">Analista de sistemas.</p>
 
-<li><b>Responsabilidades</b></li><p align="justify">Descripción.</p>
+<li><b>Responsabilidades</b></li><p align="justify">Realizar el diseño del sistema: análisis general, análisis detallado, diagrama conceptual, diseño y generación de la base de datos y normalización de la misma, documento de flujo de operación y especificaciones funcionales.</p>
 </p>
 </ul>
 
@@ -45,7 +45,7 @@
 
 <li><b>Rol</b></li><p align="justify">Diseñador.</p>
 
-<li><b>Responsabilidades</b></li><p align="justify">Descripción.</p>
+<li><b>Responsabilidades</b></li><p align="justify">Crear un concepto de sistema que ayude a cumplir los objetivos de negocio fijados por los interesados, asegurándose que la aplicación cumpla con las características de accesibilidad, navegabilidad, interactividad y usabilidad que garanticen una experiencia agradable al usuario.</p>
 </p>
 </ul>
 
