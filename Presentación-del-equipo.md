@@ -27,7 +27,7 @@
 <p align="justify">
 <li><b>Biografía</b></li> <p align="justify">Nació el 11 de mayo de 1998 en la ciudad de Bogotá, Colombia. Realizó sus estudios de primaria en el Instituto San Bernardo de la Salle y en el Colegio Nuevo Campestre donde cursó y terminó la secundaria. Actualmente está realizando sus estudios universitarios en la carrera de Ingeniería de Sistemas en la Pontificia Universidad Javeriana, actualmente está cursando su octavo semestre.</p>
 
-<li><b>Rol</b></li><p align="justify">Líder de análisis de requerimientos.</p>
+<li><b>Rol</b></li><p align="justify">Analista de sistemas.</p>
 
 <li><b>Responsabilidades</b></li><p align="justify">Descripción.</p>
 </p>
