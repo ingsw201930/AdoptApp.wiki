@@ -14,7 +14,7 @@
 
 <li><b>Rol</b></li><p align="justify">Líder del proyecto.</p>
 
-<li><b>Responsabilidades</b></li><p align="justify">Atender las necesidades de los demás expertos, brindando una solución a los requerimientos que soliciten. Realizar asignaciones de trabajo y establecer el control de los avances del proyecto, organizando juntas para seguimiento. Ser el contacto principal con el cliente y velar porque las necesidades que se pretender solucionar con el proyecto sean satisfechas con un producto de alta calidad.</p>
+<li><b>Responsabilidades</b></li><p align="justify">Atender las necesidades de los demás expertos, brindando una solución a los requerimientos que soliciten. Realizar asignaciones de trabajo y establecer el control de los avances del proyecto, organizando juntas para seguimiento. Ser el contacto principal con el cliente y velar porque las necesidades que se pretenden solucionar con el proyecto sean satisfechas con un producto de alta calidad.</p>
 </ul>
 
 ### Diego Alejandro Mateus Cruz
