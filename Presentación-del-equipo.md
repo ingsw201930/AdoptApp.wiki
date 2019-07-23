@@ -56,7 +56,7 @@
 <ul>
 <li><b>Biografía</b></li><p align="justify"> Nació el 11 de agosto de 1998 en el municipio de Soacha, Cundinamarca, donde realizó sus estudios de básica primaria y bachillerato  en una institución de Fe y Alegría. Posteriormente ingresó a estudiar Ingeniería Electrónica en la Pontificia Universidad Javeriana en el año 2016. En el mismo año empezó a estudiar inglés en Berlitz Language Institute. Actualmente estudia Ingeniería Electrónica e Ingeniera de Sistemas en la Universidad Javeriana donde cursa el octavo semestre.</p>
 
-<li><b>Rol</b></li><p align="justify">Descripción.</p>
+<li><b>Rol</b></li><p align="justify">Ingeniero de software.</p>
 
-<li><b>Responsabilidades</b></li><p align="justify">Descripción.</p>
+<li><b>Responsabilidades</b></li><p align="justify">Definir y mantener el código fuente de uno o varios componentes, garantizando que cada componente implemente la funcionalidad correcta. Asegurar la integridad de uno o más subsistemas de implementación y de sus contenidos a lo largo del desarrollo del proyecto. Garantizar que el código generado esté libre de errores por medio de la ejecución de pruebas unitarias del código construido.</p>
 </ul>
