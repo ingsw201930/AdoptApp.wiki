@@ -54,7 +54,7 @@
   <img width="157" height="200" src="https://github.com/ingsw201930/AdoptApp/blob/master/fotos_integrantes/nicolas_garcia.png">
 </p>
 <ul>
-<li><b>Biografía</b></li><p align="justify"> Nació el 11 de agosto de 1998 en el municipio de Soacha, Cundinamarca, donde realizó sus estudios de básica primaria y bachillerato  en una institución de Fe y Alegría. Posteriormente ingresó a estudiar Ingeniería Electrónica en la Pontificia Universidad Javeriana en el año 2016. En el mismo año empezó a estudiar inglés en Berlitz Language Institute. Actualmente estudia Ingeniería Electrónica e Ingeniera de Sistemas en la Universidad Javeriana donde cursa el octavo semestre.</p>
+<li><b>Biografía</b></li><p align="justify"> Nació el 11 de agosto de 1998 en el municipio de Soacha, Cundinamarca, donde realizó sus estudios de básica primaria y bachillerato  en una institución de Fe y Alegría. Posteriormente ingresó a estudiar Ingeniería Electrónica en la Pontificia Universidad Javeriana en el año 2016. En el mismo año empezó a estudiar inglés en Berlitz Language Institute. Actualmente estudia Ingeniería Electrónica e Ingeniería de Sistemas en la Universidad Javeriana donde cursa el octavo semestre.</p>
 
 <li><b>Rol</b></li><p align="justify">Ingeniero de software.</p>
 
