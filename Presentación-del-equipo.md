@@ -3,7 +3,7 @@
 
 ## Integrantes
 
-### Adrián Esteban García Ardila
+### Adrián García
 
 <p align="center">
   <img width="200" height="200" src="https://avatars0.githubusercontent.com/u/33211027?s=460&v=4">
@@ -17,7 +17,7 @@
 <li><b>Responsabilidades</b></li><p align="justify">Atender las necesidades de los demás expertos, brindando una solución a los requerimientos que soliciten. Realizar asignaciones de trabajo y establecer el control de los avances del proyecto, organizando juntas para seguimiento. Ser el contacto principal con el cliente y velar porque las necesidades que se pretenden solucionar con el proyecto sean satisfechas con un producto de alta calidad.</p>
 </ul>
 
-### Diego Alejandro Mateus Cruz
+### Diego Mateus
 
 <p align="center">
   <img width="130" height="200" src="https://github.com/ingsw201930/AdoptApp/blob/master/fotos_integrantes/diego_mateus.png">
@@ -33,7 +33,7 @@
 </p>
 </ul>
 
-### Esteban Moreno Castillo
+### Esteban Moreno
 
 <p align="center">
   <img width="200" height="200" src="https://github.com/ingsw201930/AdoptApp/blob/master/fotos_integrantes/esteban_moreno.jpg">
@@ -49,7 +49,7 @@
 </p>
 </ul>
 
-### José Nicolás García Pineda
+### Nicolás García
 <p align="center">
   <img width="157" height="200" src="https://github.com/ingsw201930/AdoptApp/blob/master/fotos_integrantes/nicolas_garcia.png">
 </p>
