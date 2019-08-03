@@ -10,7 +10,7 @@
 </p>
 
 <ul>
-<li><b>Biografía</b></li><p align="justify"> Biólogo y estudiante de pregrado de Ingeniería de Sistemas de la Pontificia Universidad Javeriana. Nació y creció en Bogotá. Desde una edad temprana ha dedicado su tiempo libre a la práctica de diferentes deportes y a jugar videojuegos.</p>
+<li><b>Biografía</b></li><p align="justify"> Biólogo y estudiante de pregrado de Ingeniería de Sistemas de la Pontificia Universidad Javeriana. Nació y creció en Bogotá. Desde niño ha dedicado su tiempo libre a la práctica de diferentes deportes y a jugar videojuegos.</p>
 
 <li><b>Rol</b></li><p align="justify">Líder del proyecto.</p>
 
