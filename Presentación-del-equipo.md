@@ -12,7 +12,7 @@
 <ul>
 <li><b>Biografía</b></li><p align="justify"> Biólogo y estudiante de pregrado de Ingeniería de Sistemas de la Pontificia Universidad Javeriana. Nació y creció en Bogotá. Desde niño ha dedicado su tiempo libre a la práctica de diferentes deportes y a jugar videojuegos.</p>
 
-<li><b>Rol</b></li><p align="justify">Gerente de proyecto y líder de configuración.</p>
+<li><b>Rol</b></li><p align="justify">Gerente de proyecto y administrador de configuración.</p>
 
 <li><b>Responsabilidades</b></li><p align="justify">Atender las necesidades de los demás expertos, brindando una solución a los requerimientos que soliciten. Realizar asignaciones de trabajo y establecer el control de los avances del proyecto, organizando juntas para seguimiento. Ser el contacto principal con el cliente y velar porque las necesidades que se pretenden solucionar con el proyecto sean satisfechas con un producto de alta calidad.</p>
 </ul>
