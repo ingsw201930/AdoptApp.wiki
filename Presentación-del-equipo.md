@@ -6,7 +6,7 @@
 ### Adrián García
 
 <p align="center">
-  <img width="200" height="200" src="https://avatars0.githubusercontent.com/u/33211027?s=460&v=4">
+  <img width="160" height="200" src="https://lh3.googleusercontent.com/_8sGF_cFXmNmCOYJKjThQjlJAiLBsTMwEkv3r3Xh4Qti0DlBUFmMM4E33-U8TCGgoZdfHkMkWRvjGJceIyiruGKVgoGvdG02aqm2w0Y-lPXmwEoizfaG7kQHfIsvl-2k6b4seOQ6xQ=w651-h867-no">
 </p>
 
 <ul>
